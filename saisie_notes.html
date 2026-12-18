@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect - Saisie de notes</title>
+</head>
+<body>
+
+   <header>
+    <h1>EduConnect</h1>
+    <p>Lycée Technique de Cotonou - <abbr title="Lycée Technique de Cotonou">LTC</abbr></p>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+                <li><a href="bulletin.html">Bulletin</a></li>
+                <li><a href="saisie_notes.html" aria-current="page">Saisie de notes</a></li>
+            </ul> 
+        </nav>
+   </header> 
+  
+   <main>
+    <h2>Saisie des notes</h2>
+    
+    <form action="#" method="POST">
+
+        <fieldset>
+            <legend>Paramètres de la saisie</legend>
+            <p>
+                <label for="classe">Classe :</label>
+                <select name="classe" id="classe" required>
+                    <option value="" disabled selected>-- Choisir une classe --</option>
+                    <option value="6A">6ème A</option>
+                    <option value="6B">6ème B</option>
+                    <option value="5A">5ème A</option>
+                    <option value="5B">5ème B</option>
+                    <option value="4A">4ème A</option>
+                    <option value="4B">4ème B</option>
+                    <option value="3B">3ème B</option>
+                    <option value="2ndeA">2nde A</option>
+                    <option value="2ndeB">2nde B</option>
+                    <option value="1ereA">1ère A</option>
+                    <option value="1ereB">1ère B</option>
+                    <option value="TleA">Terminale A</option>
+                    <option value="TleB">Terminale B</option>
+                </select> 
+            </p>
+
+            <p>
+                <label for="matiere">Matière :</label>
+                <select name="matiere" id="matiere" required>
+                    <option value="" disabled selected>-- Choisir une matière --</option>
+                    <option value="maths">Mathématiques</option>
+                    <option value="physique">Physique</option>
+                    <option value="chimie">Chimie</option>
+                    <option value="francais">Français</option>
+                    <option value="anglais">Anglais</option>
+                    <option value="histoire">Histoire</option>
+                    <option value="geographie">Géographie</option>
+                    <option value="EPS">EPS</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="sequence">Séquence :</label>
+                <select name="sequence" id="sequence" required>
+                    <option value="" disabled selected>-- Choisir une séquence --</option>
+                    <option value="S1">Séquence 1</option>
+                    <option value="S2">Séquence 2</option>
+                    <option value="S3">Séquence 3</option>
+                    <option value="S4">Séquence 4</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Notes des élèves</legend>
+
+                <table>
+                    <caption>Notes sur 20 — 5 élèves</caption>
+
+                    <thead>
+                        <tr>
+                            <th>N°</th>
+                            <th>Nom de l'élève</th>
+                            <th>Note /20</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>MENSAH Kofi</td>
+                            <td>
+                                <input type="number" id="note-1" name="note-1"
+                                       min="0" max="20" step="0.5" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>PADONOU Abigaïl</td>
+                            <td>
+                                <input type="number" id="note-2" name="note-2"
+                                       min="0" max="20" step="0.5" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>ALLAGBE Fabrice</td>
+                            <td>
+                                <input type="number" id="note-3" name="note-3"
+                                       min="0" max="20" step="0.5" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>DOSSOU Chantal</td>
+                            <td>
+                                <input type="number" id="note-4" name="note-4"
+                                min="0" max="20" step="0.5" required>
+                            </td>
+                              </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>HOUNSOU Éric</td>
+                            <td>
+                                <input type="number" id="note-5" name="note-5"
+                                       min="0" max="20" step="0.5" required>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+        </fieldset>
+
+            <p>
+                <button type="submit">Enregistrer les notes</button>
+                <button type="reset">Effacer</button>
+            </p>
+    </form>
+
+        <section>
+            <h3>Aide</h3>
+            <details>
+                <summary>Comment saisir une note ?</summary>
+                <p>Saisissez une valeur entre <strong>0</strong> et <strong>20</strong>, par pas de <strong>0.5</strong> (ex : 14.5).</p>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <address>
+            <br>Rue des Palmiers, Cotonou, Bénin <br>
+            <a href="tel:+22901234567">+229 01 23 45 67</a>
+             <p>© 2025 EduConnect - Lycée Technique de Cotonou</p>
+        </address>
+    </footer>
+
+</body>
+</html>

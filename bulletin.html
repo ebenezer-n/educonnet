@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect - Bulletin Scolaire</title>
+</head>
+<body>
+
+    <!-- EN-TÊTE DE LA PAGE (Identique) -->
+    <header>
+        <img src="images/logo.png" alt="Logo EduConnect - Lycée Technique de Cotonou" width="100">
+        <h1>EduConnect</h1>
+        <p>Plateforme de Gestion Scolaire - Lycée Technique de Cotonou</p>
+    </header>
+
+    <!-- NAVIGATION PRINCIPALE (Identique) -->
+    <nav>
+        <a href="index.html">Accueil</a> |
+        <a href="eleves.html">Liste des Élèves</a> |
+        <a href="bulletin.html">Bulletin Scolaire</a>
+    </nav>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <h2>Bulletin Scolaire</h2>
+
+        <!-- Informations de l'élève -->
+        <section id="infos-eleve">
+            <h3>Informations de l'élève</h3>
+            <!-- Tu peux remplacer le src par une photo d'élève si tu en as une -->
+            <img src="images/Koffi.webp" alt="Photo d'identité de l'élève" width="100">
+            <ul>
+                <li><strong>Nom et Prénom :</strong> MENSAH Kofi</li>
+                <li><strong>Classe :</strong> Terminale D</li>
+                <li><strong>Année scolaire :</strong> 2025-2026</li>
+                <li><strong>Matricule :</strong> LTC2025001</li>
+            </ul>
+        </section>
+
+        <!-- Tableau des notes -->
+        <section id="tableau-notes">
+            <h3>Relevé de notes - 1er Trimestre</h3>
+            
+            <table>
+                <caption>Notes et coefficients de Kofi Mensah</caption>
+                
+                <!-- En-tête -->
+                <thead>
+                    <tr>
+                        <th rowspan="2">Domaine</th>
+                        <th rowspan="2">Matière</th>
+                        <th rowspan="2">Coeff</th>
+                        <th colspan="2">Séquences</th>
+                        <th rowspan="1">Moyenne</th>
+                    </tr>
+                    <tr>
+                        <th>S1</th>
+                        <th>S2</th>
+                    </tr>
+                </thead>
+                
+                <!-- Corps du tableau (Les calculs : Note x Coef) -->
+                    <!--Domaines Sciences-->
+                    <tr>
+                        <td rowspan="3"><em>Sciences</em></td>
+                        <td>Mathématiques</td>
+                        <td>4</td>
+                        <td>16</td>
+                        <td>14</td>
+                        <td>15.00</td>
+                    </tr>
+                    <tr>
+                        <td>Physique-Chimie</td>
+                        <td>3</td>
+                        <td>13</td>
+                        <td>15</td>
+                        <td>14.00</td>
+                    </tr>
+                    <tr>
+                        <td>SVT</td>
+                        <td>3</td>
+                        <td>14</td>
+                        <td>12</td>
+                        <td>13.00</td>
+                    </tr>
+
+                    <!--Domaine Lettres-->
+                    <tr>
+                        <td rowspan="2"><em>Lettres</em></td>
+                        <td>Français</td>
+                        <td>3</td>
+                        <td>11</td>
+                        <td>13</td>
+                        <td>12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Anglais</td>
+                        <td>2</td>
+                        <td>12</td>
+                        <td>14</td>
+                        <td>13.00</td>
+                    </tr>
+                </tbody>
+
+                <!-- Pied du tableau (Totaux) -->
+                <tfoot>
+                    <tr>
+                        <td colspan="5"><strong>Moyenne</strong></td>
+                        <td><strong>14.56</strong></td>
+                    </tr>
+                    <tr>
+                        <td colspan="5">Mention</td>
+                        <td>Bien</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3">Signature du Directeur</td>
+                        <td colspan="3">Signature de l'enseignat</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Récapitulatif -->
+         <br>
+        <section id="recapitulatif">
+            <h3>Récapitulatif</h3>
+            <p><strong>Moyenne générale :</strong> 13.22 / 20</p> <!-- 238 / 18 -->
+            <p><strong>Rang :</strong> 3ème</p>
+            <p><strong>Statut :</strong> <mark>Admis</mark></p>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE (Identique) -->
+    <footer>
+        <hr><h4>Lycée Technique de Cotonou - Rue des Palmiers, Cotonou</h4>
+        <p>Téléphone : <a href="tel:+22901234567">+229 01 23 45 67</a></p>
+        <p>Email : <a href="mailto:contact@educonnect.bj">contact@educonnect.bj</a></p>
+        <p> © EduConnect — Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
